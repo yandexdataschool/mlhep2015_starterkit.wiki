@@ -28,8 +28,8 @@ wget -P /tmp http://ydf-papers.web.cern.ch/ydf-papers/data.zip
 unzip -d $DATA_DIR/mlhep2015_starterkit /tmp/data.zip
 
 # Run docker container
-docker pull scr4t/rep-single
-docker run -d -p 8888:8888 -v $DATA_DIR:/work scr4t/rep-single
+docker pull yandex/rep-mlhep2015-local:1.0
+docker run -d -p 8888:8888 -v $DATA_DIR:/work yandex/rep-mlhep2015-local:1.0
 
 # Find out docker ip and navigate to http://<docker_ip>:8888
 # There are couple ways to find docker ip, google them. Also these links can help
