@@ -5,7 +5,7 @@ While we are doing our best to deploy a cluster where you'll work on school you 
 
 What you need to do (birdseye view):
 
-1. Run [scr4t/rep-single](http://hub.docker.com/r/scr4t/rep-single) docker image. In the container you'll need starter kit [repository](https://github.com/yandexdataschool/mlhep2015_starterkit) and [data](http://ydf-papers.web.cern.ch/ydf-papers/data.zip) for it.
+1. Run [yandex/rep-mlhep2015-local](https://hub.docker.com/r/yandex/rep-mlhep2015-local/) docker image. In the container you'll need starter kit [repository](https://github.com/yandexdataschool/mlhep2015_starterkit) and [data](http://ydf-papers.web.cern.ch/ydf-papers/data.zip) for it.
 2. Have a look on notebooks in `REP_howto` directory. They can help you!
 3. Comlpete `MLHEP 2015 starterkit.ipynb` notebook.
 
