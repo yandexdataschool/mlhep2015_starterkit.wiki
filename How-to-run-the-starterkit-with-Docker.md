@@ -11,7 +11,7 @@ What you need to do (birdseye view):
 
 These instructions are kinda abstract, here are two concrete ways how you can do it:
 
-1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=EU7eWvoq2tE
+1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=7trn0vYWFcQ
 
 2. The "terminal" way. Probably this is a way if you are using Linux. You'll need to install docker in your system. There are lots of tutorials how to do that, just google it. Here is one for [Ubuntu](https://docs.docker.com/installation/ubuntulinux/).
 
@@ -28,8 +28,8 @@ wget -P /tmp http://ydf-papers.web.cern.ch/ydf-papers/data.zip
 unzip -d $DATA_DIR/mlhep2015_starterkit /tmp/data.zip
 
 # Run docker container
-docker pull yandex/rep-mlhep2015-local:1.0
-docker run -d -p 8888:8888 -v $DATA_DIR:/work yandex/rep-mlhep2015-local:1.0
+docker pull yandex/rep-mlhep2015-local
+docker run -d -p 8888:8888 -v $DATA_DIR:/work yandex/rep-mlhep2015-local
 
 # Find out docker ip and navigate to http://<docker_ip>:8888
 # There are couple ways to find docker ip, google them. Also these links can help
