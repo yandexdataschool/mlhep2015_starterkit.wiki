@@ -14,7 +14,8 @@ These instructions are kinda abstract, here are two concrete ways how you can do
 1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=c9zEFNRMwxo&feature=youtu.be
 
 2. The "terminal" way. Probably this is a way if you are using Linux. You'll need to install docker in your system. There are lots of tutorials how to do that, just google it. Here is one for [Ubuntu](https://docs.docker.com/installation/ubuntulinux/).
-Then you should do:
+
+  Then you should do:
 
 ```bash
 # Create directory where your data would be stored
