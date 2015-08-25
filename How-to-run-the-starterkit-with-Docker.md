@@ -6,12 +6,13 @@ While we are doing our best to deploy a cluster where you'll work on school you 
 What you need to do (birdseye view):
 
 1. Run docker image http://hub.docker.com/r/scr4t/rep-single
-2. Mount volume with starter kit & data http://ydf-papers.web.cern.ch/ydf-papers/mlhep-starterkit.zip
-3. Comlpete `MLHEP 2015 starterkit.ipynb` notebook
+You should clone starter kit [repository](https://github.com/yandexdataschool/mlhep2015_starterkit).
+Also you'll need to download data Kaggle: http://ydf-papers.web.cern.ch/ydf-papers/data.zip
+2. Comlpete `MLHEP 2015 starterkit.ipynb` notebook
 
 These instructions are kinda abstract, here are two concrete ways how you can do it:
 
-1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=c9zEFNRMwxo&feature=youtu.be
+1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=EU7eWvoq2tE
 
 2. The "terminal" way. Probably this is a way if you are using Linux. You'll need to install docker in your system. There are lots of tutorials how to do that, just google it. Here is one for [Ubuntu](https://docs.docker.com/installation/ubuntulinux/).
 
@@ -23,8 +24,9 @@ export DATA_DIR=$HOME/mlhep
 mkdir $DATA_DIR
 
 # Download starter kit
-wget -P /tmp http://ydf-papers.web.cern.ch/ydf-papers/mlhep-data.zip
-unzip -d $DATA_DIR/ /tmp/mlhep-data.zip
+git clone https://github.com/yandexdataschool/mlhep2015_starterkit.git $DATA_DIR/mlhep2015_starterkit
+wget -P /tmp http://ydf-papers.web.cern.ch/ydf-papers/data.zip
+unzip -d $DATA_DIR/mlhep2015_starterkit /tmp/data.zip
 
 # Run docker container
 docker pull scr4t/rep-single
