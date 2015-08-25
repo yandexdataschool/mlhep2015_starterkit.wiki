@@ -9,7 +9,7 @@ What you need to do (birdseye view):
 2. Have a look on notebooks in `REP_howto` directory. They can help you!
 3. Comlpete `MLHEP 2015 starterkit.ipynb` notebook.
 
-These instructions are kinda abstract, here are two concrete ways how you can do it:
+These instructions are rather abstract, here are two concrete ways how you can do it:
 
 1. The "GUI" way. If you are runnning OS X or Windows you can install [Kitematic](https://kitematic.com) and follow instructions on the video: http://www.youtube.com/watch?v=7trn0vYWFcQ
 
