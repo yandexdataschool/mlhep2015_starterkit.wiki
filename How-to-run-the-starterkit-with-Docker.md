@@ -38,6 +38,4 @@ docker run -d -p 8888:8888 -v $DATA_DIR:/work scr4t/rep-single
 ```
 
 
-If you'll have any problems, please drop a mail at [a.baranov@cern.ch](mailto:a.baranov@cern.ch).
-
-We'll update you with info about cluster when it'll be ready.
+If you'll have any problems, please drop a mail to [a.baranov@cern.ch](mailto:a.baranov@cern.ch).
